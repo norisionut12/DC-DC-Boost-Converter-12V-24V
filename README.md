@@ -233,7 +233,7 @@ Rules set in Board Setup:
 
 ![Ground plane on B.Cu](Poze/pcb_plan_masa_bcu.png)
 
-*Ground plane on B.Cu*
+*Ground plane on B.Cu* 
 
 ![3D Viewer, top view](Poze/pcb_3d_sus.png)
 
