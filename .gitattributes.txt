@@ -1,2 +1,0 @@
-*.asc linguist-detectable=false
-*.ash linguist-detectable=false

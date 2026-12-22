@@ -1,0 +1,6 @@
+*.asc linguist-detectable=false
+*.ASC linguist-detectable=false
+*.ash linguist-detectable=false
+*.ASH linguist-detectable=false
+*.kicad_sch linguist-detectable=false
+*.kicad_pcb linguist-detectable=false
